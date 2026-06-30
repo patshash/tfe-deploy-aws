@@ -8,7 +8,7 @@
   },
   "runArgs": ["--cap-add=NET_ADMIN", "--cap-add=NET_RAW", "--privileged"],
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2.16.1": {}
+    "ghcr.io/devcontainers/features/docker-in-docker:4.0.0": {}
   },
 
   "postCreateCommand": "bash /workspace/.devcontainer/claude-code/scripts/post-create.sh",
